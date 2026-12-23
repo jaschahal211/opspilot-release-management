@@ -9,8 +9,7 @@
 6. **Email & Real-Time Notifications:** Critical alerts are visible in the navbar dropdown and Dashboard banner upon load/refresh, but there are no WebSocket live push updates or outbound email/Slack alerts yet.
 7. **System MongoDB Not Pre-installed Locally:** The development machine used for verification did not have a global `mongod` service installed, so live dev/screenshot verification used `server/scripts/devWithMemoryDb.js` (real MongoDB 7.0.24 via `mongodb-memory-server`). Production/normal use connects directly to `MONGODB_URI` (local MongoDB or MongoDB Atlas).
 8. **Code0 Activity Logs Pending User Input:** `docs/CODE0_USAGE.md` contains honest templates for the 5 required Code0 activities and awaits the developer's genuine VS Code Code0 sessions.
-9. **Demonstration Video Not Yet Recorded:** `docs/DEMO_SCRIPT.md` provides the full 3–5 minute walkthrough script; no video URL is fabricated.
-10. **Cloud Deployment Pending Account Setup:** `render.yaml`, `client/vercel.json`, and environment templates are ready, but live deployment to Render, Vercel, and MongoDB Atlas has not been executed yet.
+9. **Cloud Deployment Pending Account Setup:** `render.yaml`, `client/vercel.json`, and environment templates are ready, but live deployment to Render, Vercel, and MongoDB Atlas has not been executed yet.
 
 ## Planned Future Enhancements
 - Route-level code splitting (`React.lazy` + `Suspense`) for faster initial bundle load.

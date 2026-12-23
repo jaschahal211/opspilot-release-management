@@ -136,7 +136,6 @@ Detailed diagrams and specs:
 - [docs/TESTING.md](docs/TESTING.md)
 - [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md)
 - [docs/INTERVIEW_PREPARATION.md](docs/INTERVIEW_PREPARATION.md)
-- [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
 
 ---
 
@@ -229,9 +228,9 @@ npm run build:client   # Vite production build -> client/dist/
 
 ---
 
-## 7. Screenshots & Demonstration
+## 7. Screenshots
 
-All screenshots below are **real captures** taken from the running OpsPilot application connected to a live seeded MongoDB instance (`1440×900`).
+All 20 screenshots below are **real captures** taken from the running OpsPilot application connected to a live seeded MongoDB instance (`1440×900`).
 
 ### Authentication & Validation
 | Login | Registration | Validation & Error Handling |
@@ -273,9 +272,6 @@ All screenshots below are **real captures** taken from the running OpsPilot appl
 | User Profile | Admin User Management |
 | --- | --- |
 | ![Profile](screenshots/15-profile.png) | ![User Management](screenshots/16-user-management.png) |
-
-### Demonstration Video
-- **Status:** Not yet recorded. A complete 3–5 minute walkthrough guide is available in [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md). *(Add your actual unlisted YouTube/Loom link here after recording.)*
 
 ---
 
